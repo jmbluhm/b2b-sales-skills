@@ -1,0 +1,28 @@
+# Ignore source document
+sales_skills
+sales_skills.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node modules (if needed later)
+node_modules/
+
+# Python (if scripts added later)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+
+# Logs
+*.log
